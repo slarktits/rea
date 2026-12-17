@@ -6,6 +6,12 @@ For work on a local application, including requests to continue without naming i
 
 On `main` there is no active application. Work on REA itself, including its code, tests and setup, follows the repository guidelines regardless of branch. Keep personal application data out of Git.
 
+## Ponytail and Graphify
+
+Use Ponytail full for coding tasks unless the user selects another mode. In Codex use `ponytail:ponytail` when available. Reuse existing code, choose the smallest complete change, check affected callers and test the result. Follow this repository's source comment and testing rules.
+
+For application code questions, run `git app-graph query "symbol or question"` before searching files. This selects the active application's own Graphify index. Run `git app-graph update` after changing its code and before relying on an index after external changes. Follow the workspace skill for scope and evidence. Keep the REA repository graph and application graphs separate.
+
 ## Product and Authority
 
 REA is a local-only reverse-engineering tool with shared CLI/MCP workflows. Distinguish observations, derivations, inferences, and unknowns; preserve Evidence provenance and session semantics through both adapters. Provider support and setup live in [README.md](README.md#choosing-a-deep-analysis-provider) and its linked guides.
