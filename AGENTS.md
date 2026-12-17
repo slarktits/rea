@@ -1,5 +1,11 @@
 # Repository Guidelines
 
+## Local application workspace
+
+For work on a local application, including requests to continue without naming it, use `.agents/skills/rea-workspace/SKILL.md`. Run `git app` at the start of each task. The active application branch selects exactly `_reference/<branch>/`. Read its `docs/STATUS.md`, keep inputs in `original/` unchanged and save results under that application only. Recheck the selection before writing if the branch might have changed. Ask only when the target is missing, ambiguous or conflicts with the request. Switch branches only when requested.
+
+On `main` there is no active application. Work on REA itself, including its code, tests and setup, follows the repository guidelines regardless of branch. Keep personal application data out of Git.
+
 ## Product and Authority
 
 REA is a local-only reverse-engineering tool with shared CLI/MCP workflows. Distinguish observations, derivations, inferences, and unknowns; preserve Evidence provenance and session semantics through both adapters. Provider support and setup live in [README.md](README.md#choosing-a-deep-analysis-provider) and its linked guides.
